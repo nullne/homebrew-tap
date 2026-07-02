@@ -7,7 +7,8 @@ cask "displaytoggle" do
   desc "Menu-bar app to toggle displays, caffeine mode, and break reminders"
   homepage "https://github.com/nullne/toggle-display"
 
-  # 应用为 ad-hoc 签名（未公证），安装时用 --no-quarantine，或首次右键 → 打开。
+  # 应用为 ad-hoc 签名（未公证）。安装后首次右键 → 打开，或执行
+  # `xattr -dr com.apple.quarantine /Applications/DisplayToggle.app`。
   app "DisplayToggle.app"
 
   zap trash: [
