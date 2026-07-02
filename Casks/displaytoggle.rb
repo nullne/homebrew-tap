@@ -1,6 +1,6 @@
 cask "displaytoggle" do
-  version "1.0"
-  sha256 "d28ef72804721e2b68dc93e32c453641f2a0e2d3cfc6cc89a3ac7bb21e42443a"
+  version "1.0.1"
+  sha256 "fed298763acd75e554cfda1dec88981554ccf58e3908db8ab6317c33dd0da805"
 
   url "https://github.com/nullne/toggle-display/releases/download/v#{version}/DisplayToggle-#{version}.dmg"
   name "DisplayToggle"
