@@ -5,21 +5,21 @@
 class Multica < Formula
   desc "Multica CLI — local agent runtime and management tool for the Multica platform"
   homepage "https://github.com/nullne/multica"
-  version "0.2.129"
+  version "0.2.130"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/nullne/multica/releases/download/v0.2.129/multica_darwin_amd64.tar.gz"
-      sha256 "cf7d928d42a4fcff1d66ada1246b4249c6e6747c9831de779a341b56b88d441b"
+      url "https://github.com/nullne/multica/releases/download/v0.2.130/multica_darwin_amd64.tar.gz"
+      sha256 "c7f7688b94bebe8fef737cb28bab238d87f580591bef44b1be13ec49b012a8a6"
 
       define_method(:install) do
         bin.install "multica"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/nullne/multica/releases/download/v0.2.129/multica_darwin_arm64.tar.gz"
-      sha256 "718bdd146f7e6a6da2c9774a7086cb7d0632851bb0e6be64d9f9b6acd1b735fb"
+      url "https://github.com/nullne/multica/releases/download/v0.2.130/multica_darwin_arm64.tar.gz"
+      sha256 "badab4e1d983861b96cac9cc5a9467f35280fa972935d3d30aec5fc30a8a1e2b"
 
       define_method(:install) do
         bin.install "multica"
@@ -29,15 +29,15 @@ class Multica < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nullne/multica/releases/download/v0.2.129/multica_linux_amd64.tar.gz"
-      sha256 "87164f4ada3ffe192d48e8d3d662fa05d142430f44b2fe6c3358fe6da4d2913c"
+      url "https://github.com/nullne/multica/releases/download/v0.2.130/multica_linux_amd64.tar.gz"
+      sha256 "9b4dc4a4ec4049c8557ff5b6dcfa066b71a3b4ecdd9035edb3986ec359ee8302"
       define_method(:install) do
         bin.install "multica"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/nullne/multica/releases/download/v0.2.129/multica_linux_arm64.tar.gz"
-      sha256 "291099fe69079681dfca4d575e8d54ba03cbf3d527a0ec8b8fb762a0100f1466"
+      url "https://github.com/nullne/multica/releases/download/v0.2.130/multica_linux_arm64.tar.gz"
+      sha256 "38a05aa2313c5079508ed2ac9450ba62960fdb708cde738cbc62878aefa2a2d1"
       define_method(:install) do
         bin.install "multica"
       end
